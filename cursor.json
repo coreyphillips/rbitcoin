@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 0,
-  "old_index": 13652,
+  "old_index": 13968,
   "new_cap_used": false,
-  "run_id": "46240403897",
-  "old_name": "crates/rbitcoin-net/src/tip_accept.rs:65:13: replace == with != in end_job",
+  "run_id": "46387001216",
+  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:1786:9: replace MempoolHub::any_tx_inv_due -> bool with false",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 69,
+  "completed_old": 316,
   "old_len": 32610,
-  "old_remaining": 32541
+  "old_remaining": 32294
 }
