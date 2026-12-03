@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
-  "new_skip": 828,
-  "old_index": 15284,
+  "new_skip": 1488,
+  "old_index": 15525,
   "new_cap_used": true,
-  "run_id": "46694036164",
-  "old_name": "crates/rbitcoin-query/src/combined_stage.rs:50:5: replace load_creates_once -> Result<Vec<CombinedCreate>, rbitcoin_store::StoreError> with Ok(vec![])",
+  "run_id": "46981367776",
+  "old_name": "crates/rbitcoin-query/src/in_flight.rs:45:9: replace HeightKeys::is_empty -> bool with true",
   "new_len": 13238,
-  "new_remaining": 12410,
-  "completed_new": 0,
-  "completed_old": 490,
+  "new_remaining": 11750,
+  "completed_new": 660,
+  "completed_old": 241,
   "old_len": 28450,
-  "old_remaining": 27960
+  "old_remaining": 28209
 }
