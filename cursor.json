@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 2009,
-  "old_index": 16671,
+  "old_index": 17334,
   "new_cap_used": true,
   "run_id": "47244080455",
-  "old_name": "crates/rbitcoin-query/src/block_pipeline.rs:1221:59: replace + with - in structural_bip68",
+  "old_name": "crates/rbitcoin-query/src/confirm_run/phases.rs:15:5: replace assemble_parent_mtp_and_bits -> Result<(u32, Vec<u32>), ConfirmError> with Ok((0, vec![]))",
   "new_len": 13238,
   "new_remaining": 11229,
-  "completed_new": 521,
-  "completed_old": 445,
+  "completed_new": 0,
+  "completed_old": 663,
   "old_len": 28450,
-  "old_remaining": 28005
+  "old_remaining": 27787
 }
