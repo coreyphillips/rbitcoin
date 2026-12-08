@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 3781,
-  "old_index": 21421,
+  "old_index": 21834,
   "new_cap_used": true,
   "run_id": "48048456478",
-  "old_name": "crates/rbitcoin-store/src/delta_loc.rs:642:20: replace || with && in load_u16_ovf",
+  "old_name": "crates/rbitcoin-store/src/hashhead.rs:30:43: replace + with -",
   "new_len": 13238,
   "new_remaining": 9457,
-  "completed_new": 253,
-  "completed_old": 493,
+  "completed_new": 0,
+  "completed_old": 413,
   "old_len": 28450,
-  "old_remaining": 27957
+  "old_remaining": 28037
 }
