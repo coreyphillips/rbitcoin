@@ -46,16 +46,18 @@
 //!    swap in a map allocated before it; after a disconnect, a note whose
 //!    spender left the best chain becomes an explicit zero. Then, outside
 //!    the exclusion, sort the frozen notes into slot order, 16 bytes a note;
-//! 2. merge each sealed page's notes over its committed record, folding
-//!    instead a committed record that already spends half its page's unset
-//!    slots, so the page's new record holds only the notes;
+//! 2. merge each sealed page's notes over its committed record in bounded
+//!    chunks (folding instead a committed record that already spends half its
+//!    page's unset slots, so the page's new record holds only the notes),
+//!    appending each chunk's records to the active segment and rolling at the
+//!    cap;
 //! 3. take the sparsest eligible segments whose live share is under a
 //!    threshold that rises with the delta's share of `spent.body`, reading
 //!    only their live records: fold each one that spends at least half its
 //!    page's unset slots, and keep the others to carry. Folds run in rounds,
 //!    each composed, written and synced into `spent.body`;
-//! 4. append the sealed pages' records and the carried ones to the active
-//!    segment, rolling at the cap, and sync the segments;
+//! 4. append any carried records to the active segment, rolling at the cap,
+//!    and sync the segments;
 //! 5. write each entry, records and the folded pages, as one log batch (or a
 //!    new base), and sync it;
 //! 6. rename `commit` and sync `spent.delta/`;
@@ -2566,7 +2568,7 @@ impl SpendPageLog {
         let mut rounds = Rounds::new(self.policy.fold_round_pages);
         let merge = Instant::now();
         let merged = self.merge_sealed(&mut w, &sealed, touch, body, &mut rounds, &mut report)?;
-        report.merge_ms = ms_since(merge).saturating_sub(merged.seg_write_ms);
+        report.merge_ms = merge.elapsed().saturating_sub(merged.seg_write).as_millis() as u64;
         let fold = self.fold(
             &w,
             &sealed,
@@ -2581,7 +2583,7 @@ impl SpendPageLog {
         let plan = Plan {
             pages: PlanPages::default(),
             appended: merged.appended,
-            seg_write_ms: merged.seg_write_ms,
+            seg_write: merged.seg_write,
             carried: fold.carried,
             folded: fold.folded,
             dir_pages: self.lock().commit.dir_pages,
@@ -2633,7 +2635,7 @@ impl SpendPageLog {
         let chunk_budget = self.policy.merge_chunk_bytes.max(1);
         let mut out = Merged {
             appended: Appended::default(),
-            seg_write_ms: 0,
+            seg_write: std::time::Duration::ZERO,
             new_bytes: 0,
             dense_bytes: 0,
         };
@@ -2695,7 +2697,7 @@ impl SpendPageLog {
             drop(committed);
             let t_seg = Instant::now();
             self.append_plan_pages(w, &chunk_plan, &mut out.appended)?;
-            out.seg_write_ms += ms_since(t_seg);
+            out.seg_write += t_seg.elapsed();
         }
         Ok(out)
     }
@@ -3041,7 +3043,7 @@ impl SpendPageLog {
         } = appended;
         let mut dir_pages = u64::from(plan.dir_pages).max(written_pages);
         report.record_bytes = record_bytes;
-        report.seg_write_ms = plan.seg_write_ms + ms_since(t);
+        report.seg_write_ms = (plan.seg_write + t.elapsed()).as_millis() as u64;
         let t = Instant::now();
         for &(page_off, at) in &plan.folded {
             placed.push((page_off / PAGE, at));
@@ -3609,7 +3611,7 @@ struct Plan {
     pages: PlanPages,
     /// Records already streamed to the active segment during `merge_sealed`.
     appended: Appended,
-    seg_write_ms: u64,
+    seg_write: std::time::Duration,
     /// Records reclaim copies unchanged, appended after `pages`. A buffer of
     /// their own, so they never regrow the one the merge sized.
     carried: PlanPages,
@@ -3628,7 +3630,7 @@ impl Default for Plan {
         Self {
             pages: PlanPages::default(),
             appended: Appended::default(),
-            seg_write_ms: 0,
+            seg_write: std::time::Duration::ZERO,
             carried: PlanPages::default(),
             folded: Vec::new(),
             dir_pages: 0,
@@ -3696,7 +3698,7 @@ struct Folded {
 /// The sealed pages merged over their committed records.
 struct Merged {
     appended: Appended,
-    seg_write_ms: u64,
+    seg_write: std::time::Duration,
     new_bytes: u64,
     /// Record bytes of pages whose merged record spends half their unset
     /// slots.
