@@ -2907,17 +2907,10 @@ impl SpendPageLog {
                     *dying.entry(seg).or_default() += len as u64;
                 }
             }
-            let total: u64 = g
-                .segs
-                .iter()
-                .filter(|(id, _)| !rolled.contains(id))
-                .map(|(_, s)| s.data())
-                .sum::<u64>()
-                + w.rolled
-                    .iter()
-                    .map(|a| a.end.saturating_sub(BLOCK))
-                    .sum::<u64>();
-            let count = g.segs.keys().filter(|id| !rolled.contains(id)).count() + rolled.len();
+            // Committed segments only: the merge has already appended and
+            // rolled this generation's records into the writer.
+            let total: u64 = g.segs.values().map(Seg::data).sum();
+            let count = g.segs.len();
             // (live permille, id, file, size), sparsest first.
             let mut candidates: Vec<(u64, u32, Arc<TableFile>, u64)> = g
                 .segs

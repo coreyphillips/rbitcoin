@@ -3880,15 +3880,35 @@ fn a_merge_streams_in_bounded_chunks_and_recovers_after_mid_merge_failure() {
     .unwrap();
     folding_commit(&log2, 2, |_| Ok(true), &mut fold_body, None).unwrap();
 
+    let segments = || {
+        std::fs::read_dir(delta_dir(&d2))
+            .unwrap()
+            .filter(|e| {
+                e.as_ref()
+                    .unwrap()
+                    .file_name()
+                    .to_string_lossy()
+                    .starts_with("seg.")
+            })
+            .count()
+    };
+    let before = segments();
     fold_body.fail_writes = true;
+    // Page 0 never folds, so its chunk appends before page 1's hot fold fails.
+    log2.note_slots(&[(16, page_meta(0, 2))]).unwrap();
     log2.note_slots(&fold_pages.map(|p| (p + 24, page_meta(p / 4096, 2))))
         .unwrap();
     assert!(folding_commit(&log2, 3, |_| Ok(true), &mut fold_body, Some(u32::MAX)).is_err());
+    assert!(
+        segments() > before,
+        "the first chunk appended before the fold failed"
+    );
 
     fold_body.fail_writes = false;
     folding_commit(&log2, 3, |_| Ok(true), &mut fold_body, Some(u32::MAX)).unwrap();
     drop(log2);
     let reloaded = SpendPageLog::load_with(&d2, &mut fold_body, fold_policy).unwrap();
+    assert_eq!(read_through(&reloaded, &fold_body, 16), page_meta(0, 2));
     for p in fold_pages {
         assert_eq!(
             read_through(&reloaded, &fold_body, p + 16),
@@ -3899,4 +3919,23 @@ fn a_merge_streams_in_bounded_chunks_and_recovers_after_mid_merge_failure() {
             page_meta(p / 4096, 2)
         );
     }
+}
+
+/// Reclaim weighs the committed segments. The rolls this checkpoint's merge
+/// already made are not reclaim pressure.
+#[test]
+fn reclaim_does_not_count_the_segments_its_own_merge_rolled() {
+    let (_clean, d) = CleanDir::new();
+    let mut body = MemBody::new(8 * 4096);
+    let log = SpendPageLog::create_with(&d, SMALL).unwrap();
+    log.note_slots(&[1u64, 2, 3].map(|p| (p * 4096 + 16, [1u8; 8])))
+        .unwrap();
+    reporting_commit(&log, 1, |_| Ok(true), &mut body, None).unwrap();
+    assert_eq!(log.stats().segments, SMALL.keep_segments as u64);
+
+    // Three records roll twice before reclaim runs.
+    log.note_slots(&[4u64, 5, 6].map(|p| (p * 4096 + 16, [2u8; 8])))
+        .unwrap();
+    let r = reporting_commit(&log, 2, |_| Ok(true), &mut body, Some(u32::MAX)).unwrap();
+    assert_eq!(r.reclaim_segments, 0, "{r:?}");
 }
