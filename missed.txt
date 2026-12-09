@@ -2202,3 +2202,56 @@ MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:170:22: replace < with > in p
 MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:173:28: replace || with && in parse_v2_geometry in 3s build + 6s test
 MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:188:65: replace * with + in parse_v2_geometry in 3s build + 6s test
 MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:188:65: replace * with / in parse_v2_geometry in 3s build + 6s test
+# 48297291667 1 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-net/src/peer.rs:236:17: delete match arm Ok(AcceptOutcome::AlreadyHave) in accept_received_from_peer in 17s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:236:66: replace && with || in accept_received_from_peer in 17s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:236:51: delete ! in accept_received_from_peer in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:255:17: delete match arm Ok(AcceptOutcome::AlreadyHave) in accept_received_from_peer in 14s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:255:66: replace && with || in accept_received_from_peer in 13s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:255:51: delete ! in accept_received_from_peer in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:270:9: delete match arm Ok(AcceptOutcome::AlreadyHave) in accept_received_from_peer in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:270:58: replace && with || in accept_received_from_peer in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:270:43: delete ! in accept_received_from_peer in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:307:9: replace || with && in keep_staged_body_after_accept_err in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:306:9: replace || with && in keep_staged_body_after_accept_err in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:310:36: replace && with || in keep_staged_body_after_accept_err in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:402:28: replace * with + in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:402:23: replace + with - in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:402:23: replace + with * in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:416:9: replace || with && in decode_queue_over_cap in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:415:9: replace || with && in decode_queue_over_cap in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:414:25: replace > with == in decode_queue_over_cap in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:414:25: replace > with >= in decode_queue_over_cap in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:415:24: replace > with == in decode_queue_over_cap in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:415:24: replace > with >= in decode_queue_over_cap in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:416:25: replace > with == in decode_queue_over_cap in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:416:25: replace > with >= in decode_queue_over_cap in 8s build + 61s test
+MISSED   crates/rbitcoin-net/src/peer.rs:427:10: replace == with != in add_decode_q_heavy in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:434:10: replace == with != in sub_decode_q_heavy in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:488:9: replace DecodeQueue::front_len -> usize with 0 in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:488:9: replace DecodeQueue::front_len -> usize with 1 in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:492:9: replace DecodeQueue::front_heavy -> bool with true in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:492:9: replace DecodeQueue::front_heavy -> bool with false in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:565:9: replace <impl Drop for DecodeQueue>::drop with () in 12s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:638:5: replace empty_no_base -> &'static NoBaseMap with Box::leak(Box::new(Default::default())) in 14s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:1901:9: delete match arm NetworkMessage::Ping(_) in apply_pre_verack in 15s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:2368:52: replace && with || in announce_ready_txid in 10s build + 61s test
+MISSED   crates/rbitcoin-net/src/peer.rs:2368:55: delete ! in announce_ready_txid in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:2673:27: replace && with || in peer_session_with in 9s build + 63s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:69:17: replace | with ^ in pack_multi in 139s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:284:19: replace += with *= in MultiList::collect in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:285:22: replace > with == in MultiList::collect in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:285:22: replace > with >= in MultiList::collect in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:327:9: replace MultiList::flush -> Result<(), StoreError> with Ok(()) in 13s build + 104s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:332:9: replace MultiList::flush_async -> Result<(), StoreError> with Ok(()) in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:470:18: replace > with == in HashHead::create_with_slots in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:470:18: replace > with < in HashHead::create_with_slots in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:470:18: replace > with >= in HashHead::create_with_slots in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:492:41: replace || with && in HashHead::open in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:503:29: replace - with + in HashHead::open in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:504:53: replace * with / in HashHead::open in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:574:9: replace HashHead::multi_count -> u64 with 0 in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:587:9: replace HashHead::at_load_cap -> bool with true in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:675:27: replace += with *= in HashHead::insert_many_file in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:850:33: replace - with + in HashHead::rewrite_to_slots in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:851:46: replace + with - in HashHead::rewrite_to_slots in 3s build + 9s test
