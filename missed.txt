@@ -2351,3 +2351,72 @@ MISSED   crates/rbitcoin-store/src/input.rs:95:33: replace || with && in Input::
 MISSED   crates/rbitcoin-store/src/input.rs:127:13: replace || with && in Input::open in 2s build + 5s test
 MISSED   crates/rbitcoin-store/src/input.rs:127:27: replace - with + in Input::open in 2s build + 5s test
 MISSED   crates/rbitcoin-store/src/input.rs:310:28: replace > with >= in Input::write_rows in 2s build + 4s test
+# 48573028121 1 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-net/src/peer.rs:3735:29: replace - with + in queue_due_tx_invs in 116s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:3904:16: replace == with != in note_block_request_window in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:3906:31: replace || with && in note_block_request_window in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:3906:23: replace < with == in note_block_request_window in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:3906:23: replace < with > in note_block_request_window in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:3906:23: replace < with <= in note_block_request_window in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:3906:40: replace == with != in note_block_request_window in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4073:63: replace && with || in apply_queued_decodes in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4481:9: delete match arm NetworkMessage::GetCFilters(_) | NetworkMessage::GetCFHeaders(_) | NetworkMessage::GetCFCheckpt(_) in handle_peer_inventory_msg in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5768:58: replace && with || in evict_pending_for_room in 10s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5768:31: delete ! in evict_pending_for_room in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5818:12: delete ! in drop_hashes_until_fit in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5875:17: replace && with || in disconnected_pending in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5874:20: replace != with == in disconnected_pending in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5880:50: replace && with || in disconnected_pending in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5880:24: delete ! in disconnected_pending in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5880:53: delete ! in disconnected_pending in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5989:46: replace && with || in retarget_stored_header_asks in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6052:12: delete ! in add_pending_ancestors in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6074:57: replace >= with < in pending_root in 8s build + 62s test
+MISSED   crates/rbitcoin-store/src/input.rs:343:49: replace + with - in Input::write_rows in 134s build + 106s test
+MISSED   crates/rbitcoin-store/src/input.rs:343:65: replace * with / in Input::write_rows in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/input.rs:360:22: replace > with == in Input::truncate_to_count in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/input.rs:360:22: replace > with >= in Input::truncate_to_count in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/input.rs:370:31: replace / with % in Input::truncate_to_count in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/input.rs:370:31: replace / with * in Input::truncate_to_count in 12s build + 107s test
+MISSED   crates/rbitcoin-store/src/input.rs:372:53: replace + with - in Input::truncate_to_count in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/input.rs:372:61: replace * with + in Input::truncate_to_count in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/input.rs:372:61: replace * with / in Input::truncate_to_count in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/input.rs:491:27: replace * with / in Input::body_abs in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/input.rs:494:57: replace * with / in Input::body_abs in 12s build + 107s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:44:35: replace - with + in TipRevalidateLog::start in 136s build + 107s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:57:21: replace += with *= in TipRevalidateLog::step in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:58:49: replace >= with < in TipRevalidateLog::step in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:166:9: replace TipRevalidateReport::is_clean -> bool with true in 14s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:166:61: replace && with || in TipRevalidateReport::is_clean in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:166:41: replace && with || in TipRevalidateReport::is_clean in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:381:77: replace - with + in Store::revalidate_tip_window_n in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:381:77: replace - with / in Store::revalidate_tip_window_n in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:404:34: replace > with == in Store::revalidate_tip_window_n in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:525:23: replace || with && in Store::block_txid_fault in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:601:61: replace + with - in Store::block_input_edge_reason in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:607:78: replace && with || in Store::block_input_edge_reason in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:607:49: replace && with || in Store::block_input_edge_reason in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:686:33: replace > with >= in Store::shrink_tip_to in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:756:20: replace <= with > in Store::class_a_confirmed_cut in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:770:16: replace > with < in Store::class_a_confirmed_cut in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:773:17: replace < with <= in Store::class_a_confirmed_cut in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:786:19: replace || with && in Store::header_tx_end in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:798:26: replace + with - in Store::first_height_past_creates in 12s build + 105s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:798:26: replace + with * in Store::first_height_past_creates in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:798:38: replace / with % in Store::first_height_past_creates in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:798:32: replace - with + in Store::first_height_past_creates in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:801:40: replace > with == in Store::first_height_past_creates in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:801:40: replace > with < in Store::first_height_past_creates in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:801:40: replace > with >= in Store::first_height_past_creates in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:807:26: replace - with + in Store::first_height_past_creates in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:807:26: replace - with / in Store::first_height_past_creates in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:808:27: replace == with != in Store::first_height_past_creates in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:811:26: replace + with - in Store::first_height_past_creates in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:811:26: replace + with * in Store::first_height_past_creates in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:825:26: replace + with - in Store::highest_height_with_tx_range in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:825:38: replace / with % in Store::highest_height_with_tx_range in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:828:24: replace == with != in Store::highest_height_with_tx_range in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:837:19: replace > with == in Store::highest_height_with_tx_range in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:837:19: replace > with >= in Store::highest_height_with_tx_range in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:846:9: replace Store::persist_class_c_repair -> Result<(), StoreError> with Ok(()) in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/integrity.rs:847:14: replace > with == in Store::persist_class_c_repair in 3s build + 9s test
