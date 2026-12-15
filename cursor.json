@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
-  "new_skip": 5879,
-  "old_index": 26859,
+  "new_skip": 6317,
+  "old_index": 27117,
   "new_cap_used": true,
-  "run_id": "49315063723",
-  "old_name": "crates/rbitcoin-store/src/txid_body.rs:26:53: replace / with %",
+  "run_id": "49632399271",
+  "old_name": "crates/rbitcoin-store/src/txstat.rs:317:40: replace / with % in TxStat::open",
   "new_len": 13238,
-  "new_remaining": 7359,
-  "completed_new": 0,
-  "completed_old": 256,
+  "new_remaining": 6921,
+  "completed_new": 438,
+  "completed_old": 258,
   "old_len": 28450,
-  "old_remaining": 28194
+  "old_remaining": 28192
 }
