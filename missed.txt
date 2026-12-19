@@ -3762,3 +3762,41 @@ MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 12s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1207:32: replace == with != in refuse_invalid_linked in 2s build + 12s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1728:37: replace && with || in advance_tip in 2s build + 13s test
+# 50450543937 1 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:257:37: replace || with && in Query::refuse_adding_prune_with_tweaks in 126s build + 89s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:264:16: replace < with == in Query::refuse_adding_prune_with_tweaks in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:264:16: replace < with <= in Query::refuse_adding_prune_with_tweaks in 12s build + 88s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:320:38: replace < with <= in Query::witnessed_pruneheight in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:356:56: replace < with == in Query::tweak_seal_blocks_prune in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:356:56: replace < with > in Query::tweak_seal_blocks_prune in 10s build + 88s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:356:56: replace < with <= in Query::tweak_seal_blocks_prune in 11s build + 88s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:365:9: replace Query::refuse_prune_advance_past_tweaks -> Result<(), QueryError> with Ok(()) in 10s build + 90s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:365:12: delete ! in Query::refuse_prune_advance_past_tweaks in 11s build + 88s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:525:27: replace || with && in Query::tweak_rows_still_next in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:135:58: replace || with && in run in 125s build + 90s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:135:69: replace >= with < in run in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:136:21: delete ! in run in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:174:9: delete field resolved from struct ExternalParentStamp expression in external_parent_stamp in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:175:9: delete field idents from struct ExternalParentStamp expression in external_parent_stamp in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/testutil.rs:122:39: replace && with || in <impl FixtureChain for Query>::commit_class_a_only in 126s build + 89s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:121:40: replace < with <= in WriteCreateLocRam::covering_height in 126s build + 89s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:125:68: replace < with > in WriteCreateLocRam::covering_height in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:125:48: replace - with / in WriteCreateLocRam::covering_height in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:150:60: replace - with + in WriteCreateLocRam::rebuild_covers in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:150:60: replace - with / in WriteCreateLocRam::rebuild_covers in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:963:13: replace || with && in structural_load_durable_spent in 130s build + 88s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:401:25: replace == with != in ordered_failure in 127s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:433:12: delete ! in <impl Drop for RePublishLoser<'_>>::drop in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:562:13: replace run_pair_loads::<impl Drop for PairPublisher>::drop with () in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:628:36: delete ! in run_pair_loads in 11s build + 88s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:643:39: replace - with + in run_pair_loads in 10s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:655:27: replace - with + in run_pair_loads in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:655:27: replace - with / in run_pair_loads in 11s build + 89s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1999:25: replace == with != in known in 99s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2998:21: replace != with == in remember_milestone in 3s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3030:13: replace != with == in publish_work in 3s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3041:8: delete ! in publish_work in 3s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3659:55: replace && with || in ensure_reserved in 2s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3732:26: replace == with != in confirmed_chain_tail in 2s build + 16s test
