@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 7719,
-  "old_index": 5299,
+  "old_index": 6843,
   "new_cap_used": true,
   "run_id": "50450543937",
-  "old_name": "crates/rbitcoin-ibd/src/ibd/header_walk.rs:4057:45: replace + with *",
+  "old_name": "crates/rbitcoin-mempool/src/error.rs:21:9: replace <impl fmt::Display for MempoolError>::fmt -> fmt::Result with Ok(Default::default())",
   "new_len": 13238,
   "new_remaining": 5519,
-  "completed_new": 203,
-  "completed_old": 372,
+  "completed_new": 0,
+  "completed_old": 1544,
   "old_len": 28450,
-  "old_remaining": 28078
+  "old_remaining": 26906
 }
