@@ -3840,3 +3840,7 @@ MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:167:79: replace >= with < in blo
 MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:183:5: replace take_http_wait_snap -> Option<(String, u32)> with None in 5s build + 24s test
 MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 11s build + 89s test
 MISSED   crates/rbitcoin-mempool/src/store.rs:333:9: replace Mempool::clear_dirty with () in 133s build + 90s test
+# 50587242569 2 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-net/src/chain.rs:1288:33: replace || with && in ChainHub::maintain_pool_after_ibd in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1714:12: delete ! in ChainHub::chaintips in 93s build + 56s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3263:13: replace || with && in ChainHub::reconsider_block_inner in 8s build + 57s test
