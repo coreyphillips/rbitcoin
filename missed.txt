@@ -3811,3 +3811,32 @@ MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:37: replace > with == in Act
 MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:80: replace > with == in ActiveMempool::maybe_compact in 11s build + 77s test
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2728:24: delete ! in ActiveMempool::restore_victims in 11s build + 77s test
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2884:18: replace || with && in ActiveMempool::remove_block_txids in 1s build + 1s test
+# 50587242569 1 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-query/src/index_writebehind.rs:180:8: delete ! in refuse_pruned_tweak_gap in 130s build + 90s test
+MISSED   crates/rbitcoin-query/src/index_writebehind.rs:189:12: replace < with == in refuse_pruned_tweak_gap in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/index_writebehind.rs:189:12: replace < with > in refuse_pruned_tweak_gap in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/index_writebehind.rs:189:12: replace < with <= in refuse_pruned_tweak_gap in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/index_writebehind.rs:195:13: replace > with >= in refuse_pruned_tweak_gap in 10s build + 90s test
+MISSED   crates/rbitcoin-query/src/index_writebehind.rs:212:20: replace && with || in tweak_follow_for in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/sp_read.rs:82:36: replace <= with > in tweaks_from_pruned_keep in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:241:28: replace >> with << in UndrainedCreates<S>::insert in 129s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:244:26: replace < with <= in UndrainedCreates<S>::insert in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:248:63: replace | with ^ in UndrainedCreates<S>::insert in 12s build + 92s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:257:21: replace < with == in UndrainedCreates<S>::forget_from in 12s build + 93s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:257:21: replace < with <= in UndrainedCreates<S>::forget_from in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:267:25: replace - with + in UndrainedCreates<S>::forget_from in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:267:25: replace - with / in UndrainedCreates<S>::forget_from in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:276:9: replace Inflight::script_is_complete -> bool with true in 130s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:276:9: replace Inflight::script_is_complete -> bool with false in 2s build + 15s test
+MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:283:9: replace Inflight::script_wave_arc -> Option<Arc<rbitcoin_consensus::script_pool::Wave>> with None in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/write.rs:702:8: delete ! in checkpoint_replay_chunk in 139s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/write.rs:814:45: replace && with || in annotate_slots_from_connected_hash in 12s build + 90s test
+MISSED   crates/rbitcoin-rpc/src/auth.rs:224:21: delete ! in write_token_file in 103s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/auth.rs:232:19: replace match guard e.kind() != std::io::ErrorKind::NotFound with false in write_token_file in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:130:32: replace || with && in RpcWake::next in 101s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:164:52: replace + with - in block_on_rpc_wait in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:167:48: replace || with && in block_on_rpc_wait in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:167:79: replace >= with < in block_on_rpc_wait in 5s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/mod.rs:183:5: replace take_http_wait_snap -> Option<(String, u32)> with None in 5s build + 24s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 11s build + 89s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:333:9: replace Mempool::clear_dirty with () in 133s build + 90s test
