@@ -3932,3 +3932,9 @@ MISSED   crates/rbitcoin-store/src/array_table.rs:1473:54: replace * with / in A
 MISSED   crates/rbitcoin-store/src/array_table.rs:1478:21: replace < with <= in ArrayTable::persist_dirty in 3s build + 8s test
 MISSED   crates/rbitcoin-store/src/array_table.rs:1509:29: replace match guard !parent.as_os_str().is_empty() with true in ArrayTable::store_dir in 3s build + 9s test
 MISSED   crates/rbitcoin-store/src/array_table.rs:1580:9: replace ArrayTable::has_unstored -> bool with true in 4s build + 9s test
+# 50742594576 2 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-net/src/chain.rs:3698:42: replace && with || in ChainHub::accept_incoming in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/chain.rs:5139:9: replace ChainHub::take_header_contextual_checks -> u64 with 1 in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/codec.rs:104:9: replace FramedMessage::is_inv_like -> bool with false in 117s build + 63s test
+MISSED   crates/rbitcoin-net/src/codec.rs:106:13: replace || with && in FramedMessage::is_inv_like in 9s build + 62s test
+MISSED   crates/rbitcoin-net/src/codec.rs:105:13: replace || with && in FramedMessage::is_inv_like in 8s build + 62s test

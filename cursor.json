@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 8622,
-  "old_index": 8496,
+  "old_index": 8998,
   "new_cap_used": true,
   "run_id": "50742594576",
-  "old_name": "crates/rbitcoin-net/src/chain.rs:3361:27: replace match guard e.is_local_fault() with true in ChainHub::activate_best_side_branch",
+  "old_name": "crates/rbitcoin-net/src/compact.rs:206:9: replace CmpctPartial::missing -> &[u64] with Vec::leak(vec![0])",
   "new_len": 13238,
   "new_remaining": 4616,
-  "completed_new": 646,
-  "completed_old": 0,
+  "completed_new": 0,
+  "completed_old": 502,
   "old_len": 28450,
-  "old_remaining": 28450
+  "old_remaining": 27948
 }
