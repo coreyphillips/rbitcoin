@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
-  "new_skip": 8622,
-  "old_index": 8998,
+  "new_skip": 8884,
+  "old_index": 9235,
   "new_cap_used": true,
-  "run_id": "50742594576",
-  "old_name": "crates/rbitcoin-net/src/compact.rs:206:9: replace CmpctPartial::missing -> &[u64] with Vec::leak(vec![0])",
+  "run_id": "50996408025",
+  "old_name": "crates/rbitcoin-net/src/fee_history_file.rs:224:22: replace < with > in load",
   "new_len": 13238,
-  "new_remaining": 4616,
-  "completed_new": 0,
-  "completed_old": 502,
+  "new_remaining": 4354,
+  "completed_new": 262,
+  "completed_old": 237,
   "old_len": 28450,
-  "old_remaining": 27948
+  "old_remaining": 28213
 }
