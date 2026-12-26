@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
-  "new_skip": 9673,
-  "old_index": 12192,
+  "new_skip": 9864,
+  "old_index": 12569,
   "new_cap_used": true,
-  "run_id": "51744020092",
-  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:7067:9: replace MempoolHub::live_adjusted_totals -> (usize, u64, u64) with (0, 1, 1)",
+  "run_id": "51910932696",
+  "old_name": "crates/rbitcoin-net/src/v2.rs:532:44: replace && with || in short_id_for_command",
   "new_len": 13238,
-  "new_remaining": 3565,
-  "completed_new": 0,
-  "completed_old": 535,
+  "new_remaining": 3374,
+  "completed_new": 191,
+  "completed_old": 377,
   "old_len": 28450,
-  "old_remaining": 27915
+  "old_remaining": 28073
 }
