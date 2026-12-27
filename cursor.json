@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 10146,
-  "old_index": 13846,
+  "old_index": 14668,
   "new_cap_used": true,
   "run_id": "52069857316",
-  "old_name": "crates/rbitcoin-primitives/src/compact.rs:10:9: replace <impl fmt::Display for PackError>::fmt -> fmt::Result with Ok(Default::default())",
+  "old_name": "crates/rbitcoin-query/src/archive.rs:848:12: delete ! in ArchiveWritePlan::retain_headers_needing_body",
   "new_len": 13238,
   "new_remaining": 3092,
-  "completed_new": 282,
-  "completed_old": 617,
+  "completed_new": 0,
+  "completed_old": 822,
   "old_len": 28450,
-  "old_remaining": 27833
+  "old_remaining": 27628
 }
