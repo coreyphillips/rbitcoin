@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 10486,
-  "old_index": 14794,
+  "old_index": 15304,
   "new_cap_used": true,
   "run_id": "52247906226",
-  "old_name": "crates/rbitcoin-query/src/batch_parents.rs:59:9: replace <impl rbitcoin_consensus::block::PinParts for PinOuts>::parts -> Option<(u64, &[u8])> with None",
+  "old_name": "crates/rbitcoin-query/src/confirm_stats.rs:11:5: replace add with ()",
   "new_len": 13238,
   "new_remaining": 2752,
-  "completed_new": 340,
-  "completed_old": 126,
+  "completed_new": 0,
+  "completed_old": 510,
   "old_len": 28450,
-  "old_remaining": 28324
+  "old_remaining": 27940
 }
