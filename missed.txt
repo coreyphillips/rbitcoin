@@ -4800,3 +4800,81 @@ MISSED   crates/rbitcoin-query/src/chain_view.rs:483:56: replace >= with < in Qu
 MISSED   crates/rbitcoin-query/src/chain_view.rs:603:27: replace match guard live.0 < missing with true in Query::stale_or_missing in 10s build + 77s test
 MISSED   crates/rbitcoin-query/src/chain_view.rs:603:34: replace < with <= in Query::stale_or_missing in 11s build + 77s test
 MISSED   crates/rbitcoin-query/src/combined_stage.rs:103:39: replace == with != in load_creates_once in 103s build + 77s test
+# 52475090771 1 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-store/src/scripthash.rs:282:9: replace ShDirty::is_marked -> bool with true in 13s build + 104s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:432:29: replace && with || in wait_staged_commit in 12s build + 104s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:432:32: delete ! in wait_staged_commit in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:612:61: replace == with != in remember_alloc in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:665:80: replace > with >= in pop_free_head in 13s build + 104s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:703:19: replace > with == in publish_bump in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:703:19: replace > with < in publish_bump in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:703:19: replace > with >= in publish_bump in 13s build + 104s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:840:28: replace == with != in read_shsr_magic in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:846:24: replace && with || in six_digit_name in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:858:28: replace == with != in next_sealed_ovf_id in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:1377:18: replace == with != in retarget_ingest_after_seal in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:1858:43: replace > with == in ScriptHashTable::has_index_occupancy in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2186:42: replace != with == in ScriptHashTable::append_staged_creates in 19s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2248:38: replace != with == in ScriptHashTable::append_staged_creates in 12s build + 104s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2264:31: replace == with != in ScriptHashTable::seed_batch_heads in 18s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2323:23: replace != with == in ScriptHashTable::stage_key_creates in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2325:32: replace != with == in ScriptHashTable::stage_key_creates in 20s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2491:54: delete ! in ScriptHashTable::free_replaced_slabs in 130s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2641:9: replace ScriptHashTable::ovf_seal_stamp -> (usize, bool) with (0, true) in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2641:9: replace ScriptHashTable::ovf_seal_stamp -> (usize, bool) with (0, false) in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2641:9: replace ScriptHashTable::ovf_seal_stamp -> (usize, bool) with (1, true) in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2641:9: replace ScriptHashTable::ovf_seal_stamp -> (usize, bool) with (1, false) in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2648:9: replace ScriptHashTable::ingest_room -> u64 with 1 in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:2907:38: replace != with == in ScriptHashTable::rewrite_entries_for_key in 20s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:3419:9: replace ScriptHashTable::publish_that_fails -> Result<(), StoreError> with Ok(()) in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:3448:9: replace ScriptHashTable::flush_synced -> Result<(), StoreError> with Ok(()) in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:215:25: replace match guard !parent.as_os_str().is_empty() with true in ahead_path in 133s build + 104s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:225:14: replace < with <= in read_page in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:233:31: replace || with && in parse_ahead_pages in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:233:18: replace < with == in parse_ahead_pages in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:233:18: replace < with <= in parse_ahead_pages in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:241:43: replace || with && in parse_ahead_pages in 12s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:374:50: replace > with >= in ScriptHashHead::large_and_empty in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:643:32: replace == with != in ScriptHashHead::sync_and_drop_ahead in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:656:32: replace == with != in ScriptHashHead::drop_ahead in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:697:23: replace || with && in ScriptHashHead::assign_empty_slots in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:814:9: replace ScriptHashHead::sync_slots -> Result<(), StoreError> with Ok(()) in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:833:27: replace & with | in write_clear in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:833:27: replace & with ^ in write_clear in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:833:22: replace + with - in write_clear in 12s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:833:22: replace + with * in write_clear in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:833:42: replace - with + in write_clear in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:833:42: replace - with / in write_clear in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:897:9: replace SlotPageCache<'a>::make_preview_room with () in 19s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:897:30: replace < with == in SlotPageCache<'a>::make_preview_room in 18s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:897:30: replace < with > in SlotPageCache<'a>::make_preview_room in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:897:30: replace < with <= in SlotPageCache<'a>::make_preview_room in 13s build + 105s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:922:30: replace - with + in SlotPageCache<'a>::load_chunk in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:1011:35: replace - with + in SlotPageCache<'a>::flush in 14s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:1011:35: replace - with / in SlotPageCache<'a>::flush in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:1018:27: replace += with -= in SlotPageCache<'a>::flush in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:1018:27: replace += with *= in SlotPageCache<'a>::flush in 13s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:1053:27: replace >= with < in SlotPageCache<'a>::flush in 13s build + 106s test
+MISSED   crates/rbitcoin-query/src/confirm_stats.rs:291:9: replace ConfirmWindow::write_phases_sum_ns -> u64 with 0 in 127s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_stats.rs:291:9: replace ConfirmWindow::write_phases_sum_ns -> u64 with 1 in 11s build + 88s test
+MISSED   crates/rbitcoin-query/src/confirm_stats.rs:300:9: replace ConfirmWindow::resolve_ns -> u64 with 0 in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_stats.rs:300:9: replace ConfirmWindow::resolve_ns -> u64 with 1 in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/confirm_stats.rs:317:15: replace == with != in ConfirmStats::add_sh_part in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/connect.rs:122:56: replace < with == in SealedTip::shrunk_to in 3s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:122:56: replace < with > in SealedTip::shrunk_to in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:122:56: replace < with <= in SealedTip::shrunk_to in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:159:9: delete ! in InflightFlush::still_running in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:235:9: replace Query::published_tip -> Option<PublishedTip> with None in 4s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:256:36: replace && with || in Query::publish_confirmed_rows in 3s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:263:19: replace < with <= in Query::publish_confirmed_rows in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:281:9: replace Query::clear_published_tip with () in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:305:20: replace || with && in Query::try_lock_tip_commit in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:472:9: replace Query::stop_tip_flush_worker with () in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:490:9: replace Query::tip_flush_spawn_fails -> bool with false in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:496:9: replace Query::tip_flush_spawn_fails -> bool with true in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:588:9: replace Query::fail_next_tip_flush_spawn with () in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:609:18: replace == with != in Query::confirm_block in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:809:33: replace == with != in Query::confirm_blocks_run_with_create_pins in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:844:12: delete ! in Query::confirm_blocks_run_with_create_pins in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1027:20: replace <= with > in Query::clamp_index_released_before in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1043:17: replace && with || in Query::sh_job_released in 2s build + 14s test
