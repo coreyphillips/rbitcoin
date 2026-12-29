@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 10927,
-  "old_index": 15453,
+  "old_index": 15879,
   "new_cap_used": true,
   "run_id": "52475090771",
-  "old_name": "crates/rbitcoin-query/src/connect.rs:1057:9: replace Query::sh_pending_max_height -> Option<u32> with Some(1)",
+  "old_name": "crates/rbitcoin-query/src/scripthash.rs:1692:9: replace Query::sh_matched_outs -> Result<HashMap<Fk, Vec<(u32, i64)>>, QueryError> with Ok(HashMap::from_iter([(Default::default(), vec![(0, 1)])]))",
   "new_len": 13238,
   "new_remaining": 2311,
-  "completed_new": 441,
-  "completed_old": 149,
+  "completed_new": 0,
+  "completed_old": 426,
   "old_len": 28450,
-  "old_remaining": 28301
+  "old_remaining": 28024
 }

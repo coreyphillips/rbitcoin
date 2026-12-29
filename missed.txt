@@ -4878,3 +4878,75 @@ MISSED   crates/rbitcoin-query/src/connect.rs:809:33: replace == with != in Quer
 MISSED   crates/rbitcoin-query/src/connect.rs:844:12: delete ! in Query::confirm_blocks_run_with_create_pins in 2s build + 14s test
 MISSED   crates/rbitcoin-query/src/connect.rs:1027:20: replace <= with > in Query::clamp_index_released_before in 2s build + 14s test
 MISSED   crates/rbitcoin-query/src/connect.rs:1043:17: replace && with || in Query::sh_job_released in 2s build + 14s test
+# 52475090771 2 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-query/src/connect.rs:1202:12: delete ! in Query::append_sh_job in 133s build + 90s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1252:37: replace < with <= in Query::advance_sh_include_hwm in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1276:40: replace >= with < in Query::drop_sh_pending_from in 12s build + 91s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1279:43: replace < with == in Query::drop_sh_pending_from in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1279:43: replace < with > in Query::drop_sh_pending_from in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1279:43: replace < with <= in Query::drop_sh_pending_from in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1282:76: replace >= with < in Query::drop_sh_pending_from in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1348:25: replace match guard h == tip.0 with true in Query::requeue_sh_writebehind in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1348:25: replace match guard h == tip.0 with false in Query::requeue_sh_writebehind in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1348:27: replace == with != in Query::requeue_sh_writebehind in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1531:9: replace Query::disconnect_tip_in_commit -> Result<(), QueryError> with Ok(()) in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/connect.rs:1537:9: replace Query::disconnect_tip_keep_pending_in_commit -> Result<(), QueryError> with Ok(()) in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/in_flight.rs:280:58: replace += with *= in InFlight::note_create_fk in 137s build + 91s test
+MISSED   crates/rbitcoin-query/src/in_flight.rs:292:15: replace == with != in InFlight::consume_eviction in 12s build + 92s test
+MISSED   crates/rbitcoin-query/src/in_flight.rs:395:33: replace && with || in InFlight::is_empty in 13s build + 91s test
+MISSED   crates/rbitcoin-query/src/in_flight.rs:399:30: replace + with - in InFlight::pack_count in 11s build + 92s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:85:39: replace || with && in Query::block_txstat_rows in 143s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:120:42: replace match guard self.prune_seqsigwit() with true in Query::load_body_from_store in 11s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:120:42: replace match guard self.prune_seqsigwit() with false in Query::load_body_from_store in 13s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:225:18: replace == with != in Query::contiguous_fk_run in 14s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:229:25: replace != with == in Query::contiguous_fk_run in 13s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:229:39: replace + with - in Query::contiguous_fk_run in 12s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:229:39: replace + with * in Query::contiguous_fk_run in 11s build + 91s test
+MISSED   crates/rbitcoin-query/src/reconstruct.rs:335:47: replace == with != in Query::fill_input_prev_txids_cached in 13s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:292:9: replace HistoryFilter::open -> Self with Default::default() in 132s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:379:41: replace < with <= in apply_history_filter in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:379:69: replace && with || in apply_history_filter in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:379:79: replace < with <= in apply_history_filter in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:390:22: replace > with >= in apply_history_filter in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:417:23: replace < with == in history_items_from_joined in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:417:23: replace < with <= in history_items_from_joined in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:425:41: replace >= with < in history_items_from_joined in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:433:27: replace < with == in history_items_from_joined in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:433:27: replace < with > in history_items_from_joined in 11s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:433:27: replace < with <= in history_items_from_joined in 11s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:754:17: delete field limit from struct HistoryFilter expression in Query::history_page_full in 27s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:755:17: delete field after_txid from struct HistoryFilter expression in Query::history_page_full in 12s build + 92s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:759:16: delete ! in Query::history_page_full in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:759:49: replace == with != in Query::history_page_full in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:777:28: replace || with && in Query::history_tail_keep in 10s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:777:44: replace != with == in Query::history_tail_keep in 18s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:790:55: replace <= with > in Query::history_tail_keep in 18s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:875:21: replace >= with < in Query::sh_join_limited in 10s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:906:16: replace == with != in Query::unpaged_join_admit in 11s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1003:20: replace && with || in Query::page_without_full_slot in 14s build + 94s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1003:16: replace > with == in Query::page_without_full_slot in 13s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1003:65: replace > with == in Query::page_without_full_slot in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1003:65: replace > with < in Query::page_without_full_slot in 11s build + 92s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1003:65: replace > with >= in Query::page_without_full_slot in 12s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1066:43: replace || with && in Query::fill_spender_identity in 12s build + 92s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1080:37: replace || with && in Query::fill_spender_identity in 14s build + 92s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1095:43: replace || with && in Query::fill_spender_identity in 12s build + 93s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1208:44: replace >= with < in Query::join_page_waves in 13s build + 92s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1219:49: replace || with && in Query::join_page_waves in 12s build + 94s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1219:52: delete ! in Query::join_page_waves in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1220:29: replace && with || in Query::join_page_waves in 11s build + 91s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1220:32: delete ! in Query::join_page_waves in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1231:48: replace >= with < in Query::join_page_waves in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1253:31: replace || with && in Query::spend_abs_offs in 10s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1340:34: replace && with || in Query::join_known_offs in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1343:49: replace || with && in Query::join_known_offs in 11s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1402:22: replace & with | in Query::join_spends_wave_fks in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1451:19: replace <= with > in Query::newest_page_scan in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1466:30: replace || with && in Query::newest_page_scan in 12s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1470:29: replace >= with < in Query::newest_page_scan in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1613:27: replace && with || in Query::newest_create_window in 10s build + 89s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1623:55: replace < with == in Query::newest_create_window in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1623:55: replace < with > in Query::newest_create_window in 10s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1623:55: replace < with <= in Query::newest_create_window in 12s build + 90s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:1657:31: replace || with && in Query::spends_of_retained_creates in 12s build + 88s test
+MISSED   crates/rbitcoin-query/src/scripthash.rs:754:17: delete field limit from struct HistoryFilter expression in Query::history_page_full in 2s build + 14s test
