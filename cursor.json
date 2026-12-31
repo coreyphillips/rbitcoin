@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
   "new_skip": 11812,
-  "old_index": 17077,
+  "old_index": 18347,
   "new_cap_used": true,
   "run_id": "52923355753",
-  "old_name": "crates/rbitcoin-query/src/confirm_run/bq_resolve.rs:302:5: replace stop_for_key_cap -> bool with true",
+  "old_name": "crates/rbitcoin-rpc/src/methods/descriptor.rs:147:24: replace == with != in checksum",
   "new_len": 13238,
   "new_remaining": 1426,
-  "completed_new": 400,
-  "completed_old": 45,
+  "completed_new": 0,
+  "completed_old": 1270,
   "old_len": 28450,
-  "old_remaining": 28405
+  "old_remaining": 27180
 }
