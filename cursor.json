@@ -1,14 +1,14 @@
 {
   "new_base": "8bf6a023b8c1adddc64672895270a4ce95717bd0",
-  "new_skip": 11812,
-  "old_index": 18347,
+  "new_skip": 12212,
+  "old_index": 18799,
   "new_cap_used": true,
-  "run_id": "52923355753",
-  "old_name": "crates/rbitcoin-rpc/src/methods/descriptor.rs:147:24: replace == with != in checksum",
+  "run_id": "53108294980",
+  "old_name": "crates/rbitcoin-rpc/src/methods/mine.rs:1883:20: replace > with >= in tx_reject_on_tip",
   "new_len": 13238,
-  "new_remaining": 1426,
-  "completed_new": 0,
-  "completed_old": 1270,
+  "new_remaining": 1026,
+  "completed_new": 400,
+  "completed_old": 452,
   "old_len": 28450,
-  "old_remaining": 27180
+  "old_remaining": 27998
 }

@@ -5276,3 +5276,107 @@ MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:65:42: replace && with ||
 MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:86:50: replace || with && in bare_multisig in 1s build + 4s test
 MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:99:28: replace > with >= in multisig_count in 1s build + 4s test
 MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:127:44: replace ^ with | in polymod in 1s build + 4s test
+# 53108294980 1 46d5be660eacbf143390f5c95c8609276997a56e
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:1839:46: replace + with * in SpendPageLog::committed_records in 104s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:1886:30: replace < with == in SpendPageLog::committed_records in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:1886:30: replace < with <= in SpendPageLog::committed_records in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:1889:59: delete - in SpendPageLog::committed_records in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2044:25: replace < with > in SpendPageLog::read_record_misses in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2045:40: replace == with != in SpendPageLog::read_record_misses in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2045:63: replace + with - in SpendPageLog::read_record_misses in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2045:63: replace + with * in SpendPageLog::read_record_misses in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2045:51: replace - with / in SpendPageLog::read_record_misses in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2045:73: replace - with / in SpendPageLog::read_record_misses in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2094:30: replace < with == in SpendPageLog::read_record_misses in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2094:30: replace < with <= in SpendPageLog::read_record_misses in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2097:59: delete - in SpendPageLog::read_record_misses in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2260:34: replace > with >= in SpendPageLog::drop_spends_above in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2266:45: replace && with || in SpendPageLog::drop_spends_above in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2266:58: replace > with >= in SpendPageLog::drop_spends_above in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2335:26: replace - with + in SpendPageLog::adopt_v29 in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2342:38: replace * with + in SpendPageLog::adopt_v29 in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2342:38: replace * with / in SpendPageLog::adopt_v29 in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2343:44: replace + with - in SpendPageLog::adopt_v29 in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2343:44: replace + with * in SpendPageLog::adopt_v29 in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2441:13: delete field since_ms from struct CheckpointReport expression in SpendPageLog::checkpoint_once in 15s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2532:40: replace + with * in SpendPageLog::merge_sealed in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2532:58: replace * with + in SpendPageLog::merge_sealed in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2532:58: replace * with / in SpendPageLog::merge_sealed in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2532:84: replace * with + in SpendPageLog::merge_sealed in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2532:84: replace * with / in SpendPageLog::merge_sealed in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2555:27: replace >= with < in SpendPageLog::merge_sealed in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2555:18: replace * with + in SpendPageLog::merge_sealed in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2556:33: replace += with *= in SpendPageLog::merge_sealed in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2721:40: replace += with *= in SpendPageLog::fold in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2730:41: replace + with - in SpendPageLog::fold in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3262:13: delete field dir_pages from struct Plan expression in SpendPageLog::clip in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2441:13: delete field since_ms from struct CheckpointReport expression in SpendPageLog::checkpoint_once in 4s build + 7s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2775:17: replace + with - in SpendPageLog::pick_victims in 111s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2779:81: replace + with - in SpendPageLog::pick_victims in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2812:50: replace > with >= in SpendPageLog::pick_victims in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2822:19: replace -= with += in SpendPageLog::pick_victims in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2822:19: replace -= with /= in SpendPageLog::pick_victims in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2860:33: replace += with *= in SpendPageLog::live_records in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2907:55: replace + with * in SpendPageLog::publish in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2907:48: replace / with % in SpendPageLog::publish in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2920:41: replace + with * in SpendPageLog::publish in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3069:42: replace > with >= in SpendPageLog::append_records in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3102:55: replace * with + in SpendPageLog::write_directory in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3102:55: replace * with / in SpendPageLog::write_directory in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3103:23: replace > with >= in SpendPageLog::write_directory in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3103:16: replace - with + in SpendPageLog::write_directory in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3103:16: replace - with / in SpendPageLog::write_directory in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3228:43: replace && with || in SpendPageLog::clip in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3228:62: replace < with <= in SpendPageLog::clip in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3262:13: delete field dir_pages from struct Plan expression in SpendPageLog::clip in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3506:32: replace += with -= in Rounds::push in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3506:32: replace += with *= in Rounds::push in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3537:29: replace += with -= in Rounds::flush in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3537:29: replace += with *= in Rounds::flush in 13s build + 90s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:123:35: replace && with || in submit_fees_json in 86s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:501:13: replace && with || in off_chain_create_height in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:502:61: replace + with * in off_chain_create_height in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:733:58: replace - with + in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:733:58: replace - with / in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:742:22: replace > with == in push_mantissa_digit in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:742:22: replace > with >= in push_mantissa_digit in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:792:18: replace > with == in parse_fixed_point_sat in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:792:18: replace > with >= in parse_fixed_point_sat in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:792:38: replace / with % in parse_fixed_point_sat in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:795:19: replace * with / in parse_fixed_point_sat in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:811:27: replace > with == in parse_fixed_point_sat in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:811:27: replace > with >= in parse_fixed_point_sat in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1000:16: delete ! in sendraw_after_accept in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1605:36: replace > with >= in submitpackage_async in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:34:9: replace && with || in allow_local_miner in 84s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:33:17: replace == with != in allow_local_miner in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:38:47: replace == with != in allow_local_miner in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:435:13: replace || with && in parse_generateblock_output in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:434:13: replace || with && in parse_generateblock_output in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:436:21: replace && with || in parse_generateblock_output in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:549:14: replace > with == in mockscheduler in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:769:9: delete match arm [b'+', b'-', ..] in locale_independent_atoi in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:770:9: delete match arm [b'+', rest @..] in locale_independent_atoi in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:774:9: delete match arm [b'-', rest @..] in locale_independent_atoi in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:789:21: replace match guard negative with true in locale_independent_atoi in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:789:21: replace match guard negative with false in locale_independent_atoi in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1078:59: replace == with != in gbt_render in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1079:41: replace + with * in gbt_render in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1316:22: replace match guard samples == MININGINFO_SAMPLES with false in getmininginfo in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1392:29: replace * with + in work_to_f64 in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1392:29: replace * with / in work_to_f64 in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1419:29: replace || with && in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1419:25: replace < with > in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1419:48: replace > with == in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1419:48: replace > with >= in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1436:24: replace + with * in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1436:13: replace % with + in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1440:15: replace > with >= in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1457:29: replace || with && in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1461:33: replace - with / in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1462:13: replace / with * in network_hash_ps in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1589:17: replace && with || in finish_submit in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1589:20: delete ! in finish_submit in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1590:21: replace && with || in finish_submit in 3s build + 22s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1734:9: replace || with && in submit_reason_is_mutated in 2s build + 5s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1851:36: replace && with || in tx_reject_on_tip in 2s build + 5s test
